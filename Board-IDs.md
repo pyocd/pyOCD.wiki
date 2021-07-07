@@ -34,4 +34,6 @@ You can see the full list of public Mbed platforms at https://os.mbed.com/api/v3
 
 To request a new board ID, fill out the form here: https://os.mbed.com/request-board-id
 
+----
+
 (Note: there is a copy of this page for DAPLink: https://github.com/ARMmbed/DAPLink/wiki/Board-IDs)

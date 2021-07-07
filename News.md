@@ -3,7 +3,7 @@ Branch configuration changes: the default branch `master` has been renamed to `m
 
 **[27-Feb-2021]** \
 Python 2 support has been dropped! Version [0.29](/pyocd/pyOCD/releases/tag/v0.29.0) is the last version to support
-    Python 2. If there is a critical issue on 0.29 that is a blocker for you and you cannot move to Python 2, please
+    Python 2. If there is a critical issue on 0.29 that is a blocker for you and you cannot move to Python 3, please
     raise [an issue](https://github.com/pyocd/pyOCD/issues/new/choose).
 
 **[04-Oct-2020]** \

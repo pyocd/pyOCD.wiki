@@ -1,3 +1,8 @@
+**[04-Oct-2021]** \
+pyOCD has several new community resources: the [pyocd.io](https://pyocd.io/) website,
+a [Slack workspace](https://join.slack.com/t/pyocd/shared_invite/zt-wmy3zvg5-nRLj1GBWYh708TVfIx9Llg),
+and a [mailing list](https://groups.google.com/g/pyocd) for announcements.
+
 **[19-Jun-2021]** \
 Branch configuration changes: the default branch `master` has been renamed to `main`, and a `develop` branch has been added to be used for active development. New pull requests should generally target `develop`. See [this discussion](/pyocd/pyOCD/discussions/1169) for more information about this change.
 

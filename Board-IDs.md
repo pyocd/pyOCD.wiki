@@ -24,15 +24,21 @@ Currently these debug probe firmware support board IDs:
 
 ## Lists
 
-The [`board_ids.py`](/pyocd/pyOCD/blob/master/pyocd/board/board_ids.py) source file in pyOCD contains a list of board IDs known to pyOCD, with some extra data such as target type and test firmware file name. This is not a comprehensive list of board IDs, however.
+The [`board_ids.py`](/pyocd/pyOCD/blob/main/pyocd/board/board_ids.py) source file in pyOCD contains a list of board IDs known to pyOCD, with some extra data such as target type and test firmware file name. This is not a comprehensive list of board IDs, however.
 
-The [`test/info.py`](/ARMmbed/DAPLink/blob/master/test/info.py) file in DAPLink contains a list of board IDs for the DAPLink firmware builds.
+The [`test/info.py`](/ARMmbed/DAPLink/blob/main/test/info.py) file in DAPLink contains a list of board IDs for the DAPLink firmware builds.
 
 You can see the full list of public Mbed platforms at https://os.mbed.com/api/v3/platforms/. The `productcode` key is the board ID. This list only reports boards that are Mbed platforms. Any non-Mbed-enabled boards with an allocated board ID are marked as hidden (because this database is also used to generate the [Mbed platforms](https://os.mbed.com/platforms/) web site), and thus will not be visible through this API. Be aware that the page take a _long_ time to fully load. You may wish to use a tool like `curl` to download the page as JSON instead.
 
 ## Getting a new ID
 
 To request a new board ID, fill out the form here: https://os.mbed.com/request-board-id
+
+## Moving forward
+
+Version 2.1 of the [CMSIS-DAP](https://arm-software.github.io/CMSIS_5/DAP/html/index.html) specification adds support for new [DAP_Info](https://arm-software.github.io/CMSIS_5/DAP/html/group__DAP__Info.html) selectors that identify the board and target. The values returned by these selectors are required to match board and target identifiers in CMSIS-Packs.
+
+PyOCD supports the new CMSIS-DAP v2.1 info selectors and will use them in preference to a board ID if available. This works with any debug probe firmware compatible with CMSIS-DAP. Thus, any new CMSIS-DAP firmware projects should support v2.1 and the new DAP_Info selectors rather than implementing board IDs.
 
 ----
 

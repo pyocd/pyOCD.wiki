@@ -5,3 +5,9 @@ Welcome to the pyOCD wiki!
 [PyOCD News](/pyocd/pyOCD/wiki/News)
 
 [Board IDs](/pyocd/pyOCD/wiki/Board-IDs)
+
+
+##### Todo lists
+
+- [General items](Giant-todo-list)
+- [Major changes and refactoring](Major-refactoring-tasks)

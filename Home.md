@@ -9,5 +9,5 @@ Welcome to the pyOCD wiki!
 
 ##### Todo lists
 
-- [General items](Giant-todo-list)
+- [General items](General-todo-list)
 - [Major changes and refactoring](Major-refactoring-tasks)

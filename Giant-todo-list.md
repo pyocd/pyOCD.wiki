@@ -1,3 +1,7 @@
+This is a massive general todo list for pyOCD. There are all sorts of tasks and ideas, from tiny issues to major refactoring or new features. They were added randomly as I noticed something, so are entirely unsorted.
+
+Pretty much anything in this list is open for contributors, but please contact the maintainers via Slack or a GH discussion before beginning work on a task. This is especially important for in-progress tasks since there is a starting point on a branch somewhere. For larger chunks of work, it would probably be a good idea to create a GH issue.
+
     Key
     - 🛠: in progress, or at least some work has been done
     - ✅: completed

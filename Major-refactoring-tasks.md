@@ -55,6 +55,12 @@ API questions:
   * want Target/CoreSightCoreComponent/CortexM reg and mem accesses to be cached, but need raw access too
   * also how DebugController fits in
     * want things like core state cached, but with some layer that always provides direct uncached access
+* split Target functionality between SoCTarget and CoreTarget
+  * limited functionality in Target
+  * move core_registers property to CoreTarget from Target
+  * breakpoints/watchpoints?
+  * no longer have SoCTarget.selected_core etc
+  * relationship to DebugContext?
 * remove ELFSymbolProvider and make ElfSymbolDecoder a subclass of SymbolProvider?
 * MEM_AP should raise MemoryAccessError from TransferFaultError when possible; separate from TransferFaultError?
 * flash/loader naming

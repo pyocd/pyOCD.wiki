@@ -1,4 +1,4 @@
-This todo list contains plans and ideas for major pyOCD changes, as well as work required before a major version bump. These tasks are not set in stone, may or may not be completed, and may be replaced with a related or different plan. Work towards these tasks is invited, but you really, really should discuss your plans in detail with maintainers first.
+This todo list contains plans and ideas for incompatible changes in the pyOCD API, major refactoring and related changes, as well as work required before a major version bump. These tasks are not set in stone, may or may not be completed, and may be replaced with a related or different plan. Work towards these tasks is invited, but you really, really should discuss your plans in detail with maintainers first.
 
 (See the icon key from the [main todo list](General-todo-list).)
 

@@ -1,3 +1,6 @@
+**[07-May-2023]** \
+The v0.35 release is out that adds the major feature of [Open-CMSIS-Pack debug sequence support]((https://pyocd.io/docs/open_cmsis_pack_support.html), and plenty of other improvements and fixes.
+
 **[04-Oct-2021]** \
 pyOCD has several new community resources: the [pyocd.io](https://pyocd.io/) website,
 a [Slack workspace](https://join.slack.com/t/pyocd/shared_invite/zt-wmy3zvg5-nRLj1GBWYh708TVfIx9Llg),

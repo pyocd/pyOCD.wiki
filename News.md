@@ -1,3 +1,6 @@
+**[04-Jul-2025]** \
+The v0.37.0 release marks a significant milestone, introducing built-in support for [CMSIS-Toolbox Run and Debug Management](https://open-cmsis-pack.github.io/cmsis-toolbox/YML-CBuild-Format/#run-and-debug-management), delivering a streamlined method for specifying debug targets, and incorporating critical bug fixes.
+
 **[07-May-2023]** \
 The v0.35 release is out that adds the major feature of [Open-CMSIS-Pack debug sequence support]((https://pyocd.io/docs/open_cmsis_pack_support.html), and plenty of other improvements and fixes.
 

@@ -1,3 +1,6 @@
+**[24-Oct-2025]** \
+The v0.40 release introduces major enhancements across GDB Server, Reset Management, and flashing operation. The GDB Server now supports multiple concurrent client connections to the same server, improved logging, and accurate architecture reporting.
+
 **[04-Jul-2025]** \
 The v0.37.0 release marks a significant milestone, introducing built-in support for [CMSIS-Toolbox Run and Debug Management](https://open-cmsis-pack.github.io/cmsis-toolbox/YML-CBuild-Format/#run-and-debug-management), delivering a streamlined method for specifying debug targets, and incorporating critical bug fixes.
 

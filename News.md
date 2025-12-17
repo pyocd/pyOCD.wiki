@@ -1,3 +1,6 @@
+**[16-Dec-2025]** \
+The v0.42 release introduces a new `run` subcommand, capable of running targets until a time limit or EOT, making it well suited for CI/CD environments that require deterministic behavior. The release also enhances integration with [CMSIS-Toolbox Run and Debug Management](https://open-cmsis-pack.github.io/cmsis-toolbox/YML-CBuild-Format/#run-and-debug-management) and includes additional improvements and fixes, such as new flash programming options, relaxed flash algorithm requirements, updated Zephyr RTOS thread state definitions, and expanded architecture support.
+
 **[24-Oct-2025]** \
 The v0.40 release introduces major enhancements across GDB Server, Reset Management, and flashing operation. The GDB Server now supports multiple concurrent client connections to the same server, improved logging, and accurate architecture reporting.
 

@@ -1,3 +1,6 @@
+**[01-Apr-2026]** \
+The v0.44.0 introduces default debug sequences as defined in the Open-CMSIS-Pack specification, improving consistency and standards alignment. It adds missing sequence support for flash programming and holding hardware reset, and changes the strategy for programming multiple flash memories to a single erase-program-verify sequence spanning all targeted memories. RTT support is updated by renaming the telnet channel mode to server, alongside improved robustness and logging. This release also adds a Segger SystemView server mode, enabling direct recording over TCP/IP via the run subcommand.
+
 **[23-Feb-2026]** \
 The 0.43 release introduces expanded support for SEGGER Real-Time Transfer (RTT) and SystemView within the `run` subcommand. RTT channels can now be individually configured via [CMSIS-Toolbox Run and Debug Management](https://open-cmsis-pack.github.io/cmsis-toolbox/YML-CBuild-Format/#run-and-debug-management), enabling flexible routing of target communication. Channels may function as standard I/O bridges, Telnet endpoints, or dedicated SystemView trace channels. Additionally, double buffering has been re-enabled for internal targets, excluding STM32H7xx devices due to known issues. Internal flash algorithms have been standardized around the `page_buffers` mechanism, and legacy template elements have been removed to improve consistency and maintainability across targets.
 
@@ -11,7 +14,7 @@ The v0.40 release introduces major enhancements across GDB Server, Reset Managem
 The v0.37.0 release marks a significant milestone, introducing built-in support for [CMSIS-Toolbox Run and Debug Management](https://open-cmsis-pack.github.io/cmsis-toolbox/YML-CBuild-Format/#run-and-debug-management), delivering a streamlined method for specifying debug targets, and incorporating critical bug fixes.
 
 **[07-May-2023]** \
-The v0.35 release is out that adds the major feature of [Open-CMSIS-Pack debug sequence support]((https://pyocd.io/docs/open_cmsis_pack_support.html), and plenty of other improvements and fixes.
+The v0.35 release is out that adds the major feature of [Open-CMSIS-Pack debug sequence support](https://pyocd.io/docs/open_cmsis_pack_support.html), and plenty of other improvements and fixes.
 
 **[04-Oct-2021]** \
 pyOCD has several new community resources: the [pyocd.io](https://pyocd.io/) website,

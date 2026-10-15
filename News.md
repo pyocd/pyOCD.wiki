@@ -1,3 +1,6 @@
+**[15-Jul-2026]**\
+The v0.45 release extends debug sequence support with new flash programming setup sequences for flashinfo based regions, fallback to FLM algorithms when flash programming sequences are unavailable, and the ability to execute Python scripts from debug sequences. It also introduces file-based input and output for RTT channels and support for saving raw SWV trace data to a file. Additional improvements include enhanced CoreSight component discovery, better compatibility with newer J-Link DLL releases, and various bug fixes. It also adds Python 3.14 support and drops support for Python 3.8.
+
 **[01-Apr-2026]** \
 The v0.44 introduces default debug sequences as defined in the Open-CMSIS-Pack specification, improving consistency and standards alignment. It adds missing sequence support for flash programming and holding hardware reset, and changes the strategy for programming multiple flash memories to a single erase-program-verify sequence spanning all targeted memories. RTT support is updated by renaming the telnet channel mode to server, alongside improved robustness and logging. This release also adds a Segger SystemView server mode, enabling direct recording over TCP/IP via the run subcommand.
 
